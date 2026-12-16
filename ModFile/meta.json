@@ -1,6 +1,6 @@
 {
   "name": "Soccer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "ebe1.kenobi",
   "description": "Soccer versus mode: no arrows, one ball, one goal each side",
   "dll": "TFModFortRiseGameModeSoccer.dll",
@@ -9,5 +9,10 @@
       "name": "FortRise",
       "version": "5.3.3"
     }
-  ]
+  ],
+  "update": {
+    "gamebanana": {
+      "id": 713339
+    }
+  }
 }
